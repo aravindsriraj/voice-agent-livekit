@@ -1,0 +1,17 @@
+.env*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.data/
+frontend/dist/
+frontend/node_modules/
+livekit.toml
+.agents/
+.claude/
+.codex/
+AGENTS.md
+skills-lock.json
+docs/superpowers/
+.DS_Store

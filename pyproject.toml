@@ -1,0 +1,17 @@
+[project]
+name = "roofing-voice-demo"
+version = "0.1.0"
+description = "Browser voice demo for roofing estimate scheduling"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "livekit-agents[google]==1.9.2",
+  "python-dotenv>=1,<2",
+  "uvicorn>=0.34,<1",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.12,<1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!pyproject.toml
+!uv.lock
+!roofing_demo/
+!roofing_demo/*.py
